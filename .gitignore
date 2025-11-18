@@ -1,0 +1,10 @@
+# não versionar dados e artefatos pesados
+*.csv
+*.txt
+*.7z
+*.zip
+data/
+caged/
+prints/
+__pycache__/
+*.log
